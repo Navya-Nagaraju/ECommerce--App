@@ -1,0 +1,416 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|solutionrelative:productapi.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.infrastructure\\dependencyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|solutionrelative:productapi.infrastructure\\dependencyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBAB2F2-3861-4D9A-B1AC-5752FC09777C}|..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\eCommerce.SharedLibrary.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.sharedlibrarysolution\\ecommerce.sharedlibrary\\dependencyinjection\\jwtauthenticationscheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.application\\interfaces\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|solutionrelative:productapi.application\\interfaces\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798AC832-6188-44C4-B280-C0DCDBAB9D00}|ProductApi.Domain\\ProductApi.Domain.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798AC832-6188-44C4-B280-C0DCDBAB9D00}|ProductApi.Domain\\ProductApi.Domain.csproj|solutionrelative:productapi.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.presentation\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|solutionrelative:productapi.presentation\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|solutionrelative:productapi.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC0FFBB-F66F-4C2C-8A0F-F5CCE24174BB}|UnitTest.ProductApi\\UnitTest.ProductApi.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\unittest.productapi\\repositories\\productrepositorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC0FFBB-F66F-4C2C-8A0F-F5CCE24174BB}|UnitTest.ProductApi\\UnitTest.ProductApi.csproj|solutionrelative:unittest.productapi\\repositories\\productrepositorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC0FFBB-F66F-4C2C-8A0F-F5CCE24174BB}|UnitTest.ProductApi\\UnitTest.ProductApi.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\unittest.productapi\\controllers\\productcontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC0FFBB-F66F-4C2C-8A0F-F5CCE24174BB}|UnitTest.ProductApi\\UnitTest.ProductApi.csproj|solutionrelative:unittest.productapi\\controllers\\productcontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|solutionrelative:productapi.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|solutionrelative:productapi.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.infrastructure\\data\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|solutionrelative:productapi.infrastructure\\data\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.presentation\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|solutionrelative:productapi.presentation\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBAB2F2-3861-4D9A-B1AC-5752FC09777C}|..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\eCommerce.SharedLibrary.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.sharedlibrarysolution\\ecommerce.sharedlibrary\\responses\\operationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.infrastructure\\data\\productdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|solutionrelative:productapi.infrastructure\\data\\productdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBAB2F2-3861-4D9A-B1AC-5752FC09777C}|..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\eCommerce.SharedLibrary.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.sharedlibrarysolution\\ecommerce.sharedlibrary\\dependencyinjection\\sharedservicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.presentation\\productapi.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE77A4F5-63EC-4061-B892-103C6065D0D0}|ProductApi.Presentation\\ProductApi.Presentation.csproj|solutionrelative:productapi.presentation\\productapi.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBAB2F2-3861-4D9A-B1AC-5752FC09777C}|..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\eCommerce.SharedLibrary.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.sharedlibrarysolution\\ecommerce.sharedlibrary\\interface\\igenericinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.infrastructure\\productapi.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|solutionrelative:productapi.infrastructure\\productapi.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.application\\productapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|solutionrelative:productapi.application\\productapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.application\\dtos\\conversions\\productconversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9A96B1B-3CFB-43CF-A441-66BEBD913609}|ProductApi.Application\\ProductApi.Application.csproj|solutionrelative:productapi.application\\dtos\\conversions\\productconversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798AC832-6188-44C4-B280-C0DCDBAB9D00}|ProductApi.Domain\\ProductApi.Domain.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.domain\\productapi.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{798AC832-6188-44C4-B280-C0DCDBAB9D00}|ProductApi.Domain\\ProductApi.Domain.csproj|solutionrelative:productapi.domain\\productapi.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.productapisolution\\productapi.infrastructure\\data\\migrations\\20251218012508_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B659B81-6ED5-491D-B870-9A856D0E4B6B}|ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj|solutionrelative:productapi.infrastructure\\data\\migrations\\20251218012508_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JWTAuthenticationScheme.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\JWTAuthenticationScheme.cs",
+              "RelativeDocumentMoniker": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\JWTAuthenticationScheme.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\JWTAuthenticationScheme.cs",
+              "RelativeToolTip": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\JWTAuthenticationScheme.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAuwCsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:33:00.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepositoryTest.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\UnitTest.ProductApi\\Repositories\\ProductRepositoryTest.cs",
+              "RelativeDocumentMoniker": "UnitTest.ProductApi\\Repositories\\ProductRepositoryTest.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\UnitTest.ProductApi\\Repositories\\ProductRepositoryTest.cs",
+              "RelativeToolTip": "UnitTest.ProductApi\\Repositories\\ProductRepositoryTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJwAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T19:41:43.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\DTOs\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "ProductApi.Application\\DTOs\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\DTOs\\ProductDTO.cs",
+              "RelativeToolTip": "ProductApi.Application\\DTOs\\ProductDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:02:56.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductControllerTest.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\UnitTest.ProductApi\\Controllers\\ProductControllerTest.cs",
+              "RelativeDocumentMoniker": "UnitTest.ProductApi\\Controllers\\ProductControllerTest.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\UnitTest.ProductApi\\Controllers\\ProductControllerTest.cs",
+              "RelativeToolTip": "UnitTest.ProductApi\\Controllers\\ProductControllerTest.cs",
+              "ViewState": "AQIAAMkAAAAAAAAAAAAAAOUAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T18:54:05.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251218012508_First.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Data\\Migrations\\20251218012508_First.cs",
+              "RelativeDocumentMoniker": "ProductApi.Infrastructure\\Data\\Migrations\\20251218012508_First.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Data\\Migrations\\20251218012508_First.cs",
+              "RelativeToolTip": "ProductApi.Infrastructure\\Data\\Migrations\\20251218012508_First.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:25:08.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SharedServiceContainer.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "RelativeDocumentMoniker": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "RelativeToolTip": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAIBcwC0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:07:41.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Data\\ProductDbContextFactory.cs",
+              "RelativeDocumentMoniker": "ProductApi.Infrastructure\\Data\\ProductDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Data\\ProductDbContextFactory.cs",
+              "RelativeToolTip": "ProductApi.Infrastructure\\Data\\ProductDbContextFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:48:23.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OperationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "RelativeDocumentMoniker": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "RelativeToolTip": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:22:29.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IGenericInterface.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Interface\\IGenericInterface.cs",
+              "RelativeDocumentMoniker": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Interface\\IGenericInterface.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Interface\\IGenericInterface.cs",
+              "RelativeToolTip": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Interface\\IGenericInterface.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T23:59:51.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductApi.Presentation\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductApi.Presentation\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAUwFAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:57:26.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "ProductApi.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\Program.cs",
+              "RelativeToolTip": "ProductApi.Presentation\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:53:00.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductApi.Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\appsettings.json",
+              "RelativeToolTip": "ProductApi.Presentation\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T21:56:28.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProductApi.Presentation\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProductApi.Presentation\\Properties\\launchSettings.json",
+              "ViewState": "AQIAABEAAAAAAAAAAABjwBAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T21:55:32.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceContainer.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\DependencyInjection\\ServiceContainer.cs",
+              "RelativeDocumentMoniker": "ProductApi.Infrastructure\\DependencyInjection\\ServiceContainer.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\DependencyInjection\\ServiceContainer.cs",
+              "RelativeToolTip": "ProductApi.Infrastructure\\DependencyInjection\\ServiceContainer.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAABAAAABuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:40:50.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductApi.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ProductApi.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AQIAAHgAAAAAAAAAAAAuwIwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:32:38.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Data\\ProductDbContext.cs",
+              "RelativeDocumentMoniker": "ProductApi.Infrastructure\\Data\\ProductDbContext.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\Data\\ProductDbContext.cs",
+              "RelativeToolTip": "ProductApi.Infrastructure\\Data\\ProductDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T20:36:38.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductApi.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj",
+              "RelativeToolTip": "ProductApi.Infrastructure\\ProductApi.Infrastructure.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T20:32:23.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProduct.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\Interfaces\\IProduct.cs",
+              "RelativeDocumentMoniker": "ProductApi.Application\\Interfaces\\IProduct.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\Interfaces\\IProduct.cs",
+              "RelativeToolTip": "ProductApi.Application\\Interfaces\\IProduct.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:44:02.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductConversion.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\DTOs\\Conversions\\ProductConversion.cs",
+              "RelativeDocumentMoniker": "ProductApi.Application\\DTOs\\Conversions\\ProductConversion.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\DTOs\\Conversions\\ProductConversion.cs",
+              "RelativeToolTip": "ProductApi.Application\\DTOs\\Conversions\\ProductConversion.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAGBlwCoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:33:25.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductApi.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\ProductApi.Application.csproj",
+              "RelativeDocumentMoniker": "ProductApi.Application\\ProductApi.Application.csproj",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Application\\ProductApi.Application.csproj",
+              "RelativeToolTip": "ProductApi.Application\\ProductApi.Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T16:25:58.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ProductApi.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "ProductApi.Domain\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:22:49.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductApi.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Domain\\ProductApi.Domain.csproj",
+              "RelativeDocumentMoniker": "ProductApi.Domain\\ProductApi.Domain.csproj",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Domain\\ProductApi.Domain.csproj",
+              "RelativeToolTip": "ProductApi.Domain\\ProductApi.Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T16:22:24.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductApi.Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\ProductApi.Presentation.csproj",
+              "RelativeDocumentMoniker": "ProductApi.Presentation\\ProductApi.Presentation.csproj",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ProductApiSolution\\ProductApi.Presentation\\ProductApi.Presentation.csproj",
+              "RelativeToolTip": "ProductApi.Presentation\\ProductApi.Presentation.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T16:20:45.216Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

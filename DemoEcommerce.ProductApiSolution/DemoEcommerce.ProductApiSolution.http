@@ -1,0 +1,6 @@
+@DemoEcommerce.ProductApiSolution_HostAddress = http://localhost:5014
+
+GET {{DemoEcommerce.ProductApiSolution_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\bin\Debug\net8.0\AuthenticationApi.Domain.deps.json
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\bin\Debug\net8.0\AuthenticationApi.Domain.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\bin\Debug\net8.0\AuthenticationApi.Domain.pdb
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\bin\Debug\net8.0\eCommerce.SharedLibrary.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\bin\Debug\net8.0\eCommerce.SharedLibrary.pdb
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.csproj.AssemblyReference.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.AssemblyInfoInputs.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.AssemblyInfo.cs
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.sourcelink.json
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\Authenti.50218E98.Up2Date
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\refint\AuthenticationApi.Domain.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\AuthenticationApi.Domain.pdb
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.AuthenticationApiSolution\AuthenticationApi.Domain\obj\Debug\net8.0\ref\AuthenticationApi.Domain.dll

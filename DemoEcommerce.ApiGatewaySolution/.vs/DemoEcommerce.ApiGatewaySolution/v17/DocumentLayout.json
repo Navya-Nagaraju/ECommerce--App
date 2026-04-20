@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.apigatewaysolution\\apigateway.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|solutionrelative:apigateway.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.apigatewaysolution\\apigateway.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|solutionrelative:apigateway.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.apigatewaysolution\\apigateway.presentation\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|solutionrelative:apigateway.presentation\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B778BC-1B6F-46E3-B9A9-224DE48EC729}|..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\eCommerce.SharedLibrary.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.sharedlibrarysolution\\ecommerce.sharedlibrary\\middleware\\listentoonlyapigateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.apigatewaysolution\\apigateway.presentation\\middleware\\addsignaturetorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|solutionrelative:apigateway.presentation\\middleware\\addsignaturetorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B778BC-1B6F-46E3-B9A9-224DE48EC729}|..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\eCommerce.SharedLibrary.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.sharedlibrarysolution\\ecommerce.sharedlibrary\\responses\\operationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.apigatewaysolution\\apigateway.presentation\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|solutionrelative:apigateway.presentation\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerce.apigatewaysolution\\apigateway.presentation\\apigateway.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{626FD7C8-BF21-4515-9021-65A037E5579F}|ApiGateway.Presentation\\ApiGateway.Presentation.csproj|solutionrelative:apigateway.presentation\\apigateway.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListenToOnlyApiGateway.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Middleware\\ListenToOnlyApiGateway.cs",
+              "RelativeDocumentMoniker": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Middleware\\ListenToOnlyApiGateway.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Middleware\\ListenToOnlyApiGateway.cs",
+              "RelativeToolTip": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Middleware\\ListenToOnlyApiGateway.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:27:21.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OperationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "RelativeDocumentMoniker": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "RelativeToolTip": "..\\DemoEcommerce.SharedLibrarySolution\\eCommerce.SharedLibrary\\Responses\\OperationResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:14:33.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddSignatureToRequest.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Middleware\\AddSignatureToRequest.cs",
+              "RelativeDocumentMoniker": "ApiGateway.Presentation\\Middleware\\AddSignatureToRequest.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Middleware\\AddSignatureToRequest.cs",
+              "RelativeToolTip": "ApiGateway.Presentation\\Middleware\\AddSignatureToRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T15:58:21.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiGateway.Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\ApiGateway.Presentation.csproj",
+              "RelativeDocumentMoniker": "ApiGateway.Presentation\\ApiGateway.Presentation.csproj",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\ApiGateway.Presentation.csproj",
+              "RelativeToolTip": "ApiGateway.Presentation\\ApiGateway.Presentation.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T15:02:57.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Program.cs",
+              "RelativeToolTip": "ApiGateway.Presentation\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T15:34:08.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ocelot.json",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway.Presentation\\Ocelot.json",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Ocelot.json",
+              "RelativeToolTip": "ApiGateway.Presentation\\Ocelot.json",
+              "ViewState": "AQIAAIcAAAAAAAAAAAAAAI4AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T15:04:05.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiGateway.Presentation\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiGateway.Presentation\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAABTwBcAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T14:53:54.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateway.Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerce.ApiGatewaySolution\\ApiGateway.Presentation\\appsettings.json",
+              "RelativeToolTip": "ApiGateway.Presentation\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T14:53:47.535Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

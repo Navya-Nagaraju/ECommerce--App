@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.application\\dependencyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|solutionrelative:orderapi.application\\dependencyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A773E18-DF36-4BA9-8A1A-132D7C0E9A9B}|OrderApi.Presentation\\OrderApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A773E18-DF36-4BA9-8A1A-132D7C0E9A9B}|OrderApi.Presentation\\OrderApi.Presentation.csproj|solutionrelative:orderapi.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A773E18-DF36-4BA9-8A1A-132D7C0E9A9B}|OrderApi.Presentation\\OrderApi.Presentation.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.presentation\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A773E18-DF36-4BA9-8A1A-132D7C0E9A9B}|OrderApi.Presentation\\OrderApi.Presentation.csproj|solutionrelative:orderapi.presentation\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30E90B3-C814-462D-8CE9-C3F4D390BE6F}|OrderApi.Infrastructure\\OrderApi.Infrastructure.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30E90B3-C814-462D-8CE9-C3F4D390BE6F}|OrderApi.Infrastructure\\OrderApi.Infrastructure.csproj|solutionrelative:orderapi.infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF033634-7FA7-44F7-9641-2CE13AA79EE7}|OrderApi.Domain\\OrderApi.Domain.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF033634-7FA7-44F7-9641-2CE13AA79EE7}|OrderApi.Domain\\OrderApi.Domain.csproj|solutionrelative:orderapi.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.application\\dtos\\conversions\\orderconversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|solutionrelative:orderapi.application\\dtos\\conversions\\orderconversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.application\\dtos\\appuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|solutionrelative:orderapi.application\\dtos\\appuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.application\\dtos\\orderdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|solutionrelative:orderapi.application\\dtos\\orderdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.application\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|solutionrelative:orderapi.application\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E44F0D4D-820C-4CD5-9EE1-82C493375FB9}|UnitTest.OrderApi\\UnitTest.OrderApi.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\unittest.orderapi\\services\\orderservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E44F0D4D-820C-4CD5-9EE1-82C493375FB9}|UnitTest.OrderApi\\UnitTest.OrderApi.csproj|solutionrelative:unittest.orderapi\\services\\orderservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|c:\\users\\nbgm\\source\\repos\\demoecommercemicroserviceproject\\demoecommerc.orderapisolution\\orderapi.application\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2A0D3A-17F1-4764-A4B3-5537ACD58280}|OrderApi.Application\\OrderApi.Application.csproj|solutionrelative:orderapi.application\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceContainer.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DependencyInjection\\ServiceContainer.cs",
+              "RelativeDocumentMoniker": "OrderApi.Application\\DependencyInjection\\ServiceContainer.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DependencyInjection\\ServiceContainer.cs",
+              "RelativeToolTip": "OrderApi.Application\\DependencyInjection\\ServiceContainer.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAxwDAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:39:17.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "OrderApi.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "OrderApi.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AQIAAG8AAAAAAAAAAAAowIYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:38:13.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "OrderApi.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "OrderApi.Domain\\Entities\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:37:54.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderConversion.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\Conversions\\OrderConversion.cs",
+              "RelativeDocumentMoniker": "OrderApi.Application\\DTOs\\Conversions\\OrderConversion.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\Conversions\\OrderConversion.cs",
+              "RelativeToolTip": "OrderApi.Application\\DTOs\\Conversions\\OrderConversion.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAwwDMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:37:27.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppUserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\AppUserDTO.cs",
+              "RelativeDocumentMoniker": "OrderApi.Application\\DTOs\\AppUserDTO.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\AppUserDTO.cs",
+              "RelativeToolTip": "OrderApi.Application\\DTOs\\AppUserDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:37:04.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderDetailsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\OrderDetailsDTO.cs",
+              "RelativeDocumentMoniker": "OrderApi.Application\\DTOs\\OrderDetailsDTO.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\OrderDetailsDTO.cs",
+              "RelativeToolTip": "OrderApi.Application\\DTOs\\OrderDetailsDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:36:49.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\OrderDTO.cs",
+              "RelativeDocumentMoniker": "OrderApi.Application\\DTOs\\OrderDTO.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\DTOs\\OrderDTO.cs",
+              "RelativeToolTip": "OrderApi.Application\\DTOs\\OrderDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:36:25.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\UnitTest.OrderApi\\Services\\OrderServiceTest.cs",
+              "RelativeDocumentMoniker": "UnitTest.OrderApi\\Services\\OrderServiceTest.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\UnitTest.OrderApi\\Services\\OrderServiceTest.cs",
+              "RelativeToolTip": "UnitTest.OrderApi\\Services\\OrderServiceTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGAAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T23:55:19.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "OrderApi.Application\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Application\\Services\\IOrderService.cs",
+              "RelativeToolTip": "OrderApi.Application\\Services\\IOrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T23:45:57.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Presentation\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderApi.Presentation\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Presentation\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderApi.Presentation\\Controllers\\OrdersController.cs",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAgwFQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:02:51.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "OrderApi.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\NBGM\\source\\repos\\DemoEcommerceMicroserviceProject\\DemoEcommerc.OrderApiSolution\\OrderApi.Presentation\\Program.cs",
+              "RelativeToolTip": "OrderApi.Presentation\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T22:54:59.604Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

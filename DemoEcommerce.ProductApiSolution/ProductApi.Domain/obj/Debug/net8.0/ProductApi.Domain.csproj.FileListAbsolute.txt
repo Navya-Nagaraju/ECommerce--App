@@ -1,0 +1,12 @@
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\bin\Debug\net8.0\ProductApi.Domain.deps.json
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\bin\Debug\net8.0\ProductApi.Domain.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\bin\Debug\net8.0\ProductApi.Domain.pdb
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.AssemblyInfoInputs.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.AssemblyInfo.cs
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.sourcelink.json
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\refint\ProductApi.Domain.dll
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ProductApi.Domain.pdb
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\ProductApi.Domain\obj\Debug\net8.0\ref\ProductApi.Domain.dll

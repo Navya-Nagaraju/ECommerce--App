@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway.Presentation", "ApiGateway.Presentation\ApiGateway.Presentation.csproj", "{626FD7C8-BF21-4515-9021-65A037E5579F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "eCommerce.SharedLibrary", "..\DemoEcommerce.SharedLibrarySolution\eCommerce.SharedLibrary\eCommerce.SharedLibrary.csproj", "{62B778BC-1B6F-46E3-B9A9-224DE48EC729}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{626FD7C8-BF21-4515-9021-65A037E5579F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{626FD7C8-BF21-4515-9021-65A037E5579F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{626FD7C8-BF21-4515-9021-65A037E5579F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{626FD7C8-BF21-4515-9021-65A037E5579F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62B778BC-1B6F-46E3-B9A9-224DE48EC729}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62B778BC-1B6F-46E3-B9A9-224DE48EC729}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62B778BC-1B6F-46E3-B9A9-224DE48EC729}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62B778BC-1B6F-46E3-B9A9-224DE48EC729}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1B4FEC5-11C4-46ED-B5D3-10A27536B81C}
+	EndGlobalSection
+EndGlobal

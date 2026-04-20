@@ -1,0 +1,8 @@
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.csproj.AssemblyReference.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.AssemblyInfoInputs.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.AssemblyInfo.cs
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.csproj.CoreCompileInputs.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\NBGM\source\repos\DemoEcommerceMicroserviceProject\DemoEcommerce.ProductApiSolution\obj\Debug\net8.0\DemoEcommerce.ProductApiSolution.sourcelink.json
